@@ -4,6 +4,16 @@ layout: home
 permalink: /
 ---
 
+## TINY RTS
+
+![tinyrts](tinyrts.png)
+
+"TINY RTS" is a competitive RTS game similar to Puyo Puyo.
+
+- [Game(Web)](https://saltedhoya.com/tinyrts/)
+
+---
+
 ## IIIIIIlI
 
 ![IIIIIIlI](IIIIIIlI.png)
