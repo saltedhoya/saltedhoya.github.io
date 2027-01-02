@@ -4,6 +4,17 @@ layout: home
 permalink: /
 ---
 
+## TOAST CHAIN
+
+![toastchain](toastchain.png)
+
+"TOAST CHAIN" is a chain-reaction puzzle game where you control a slice of toast to guide your friends to the goal.
+
+- [Game(Web)](https://saltedhoya.com/toastchain/)
+
+---
+
+
 ## TINY RTS
 
 ![tinyrts](tinyrts.png)
